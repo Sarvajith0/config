@@ -1,0 +1,16 @@
+{
+    "disableAutoExpandOnTrackChange": true,
+    "dynamicIslandLeftSwipeItems": [
+        "cava",
+        "time",
+        "date",
+        "battery"
+    ],
+    "hoverExpandAction": 0,
+    "islandExclusiveZone": 0,
+    "islandTopMargin": 2,
+    "timeFontFamily": "Inter Display",
+    "wallpaperLibraryPath": "/home/rogue/Wallpapers",
+    "wallpaperPywalEnabled": false,
+    "wallpaperTransitionType": "any"
+}

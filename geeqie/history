@@ -1,0 +1,16 @@
+#History lists
+
+[path_list]
+"/home/rogue"
+"/home/rogue/Documents"
+"/home/rogue/Documents/backup"
+
+[shortcuts]
+"Home[path]/home/rogue"
+"Desktop[path]/home/rogue/Desktop"
+"Collections[path]/home/rogue/.local/share/geeqie/collections"
+
+[image_list]
+"/home/rogue/Documents/backup/MemoryDump_Lab1.raw"
+
+#end

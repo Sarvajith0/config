@@ -1,0 +1,3 @@
+{"sent_at":"2026-10-13T07:03:27.772Z","sdk":{"name":"sentry.javascript.electron","version":"4.24.0"}}
+{"type":"session"}
+{"sid":"f0a3b3bfc521429a98d37b514cfecec2","init":true,"started":"2026-10-13T07:02:47.665Z","timestamp":"2026-10-13T07:03:27.772Z","status":"ok","errors":1,"duration":40.107643127441406,"attrs":{"release":"balenaEtcher@2.1.7","environment":"production","user_agent":"Node.js/22"}}

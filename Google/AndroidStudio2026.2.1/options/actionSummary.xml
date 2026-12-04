@@ -1,0 +1,25 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <e n="$SelectAll">
+      <i c="1" l="1791884821397" />
+    </e>
+    <e n="EditorCopy">
+      <i c="6" l="1791885453931" />
+    </e>
+    <e n="EditorEscape">
+      <i c="1" l="1791885577361" />
+    </e>
+    <e n="com.android.tools.idea.apk.viewer.dex.ShowDisassemblyAction">
+      <i c="30" l="1791885623105" />
+    </e>
+    <e n="com.android.tools.idea.apk.viewer.dex.ShowReferencesAction">
+      <i c="1" l="1791884795695" />
+    </e>
+    <e n="com.intellij.ide.lightEdit.LightEditTabs$CloseTabAction">
+      <i c="1" l="1791884113026" />
+    </e>
+    <e n="com.intellij.openapi.fileEditor.impl.tabActions.CloseTab">
+      <i c="1" l="1791884169337" />
+    </e>
+  </component>
+</application>

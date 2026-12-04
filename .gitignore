@@ -16,3 +16,4 @@ electron-builder.json
 mimeapps.list
 systemd/
 vesktop/
+beets/

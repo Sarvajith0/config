@@ -1,0 +1,32 @@
+<application>
+  <component name="RecentProjectsManager">
+    <option name="additionalInfo">
+      <map>
+        <entry key="$APPLICATION_CONFIG_DIR$/light-edit">
+          <value>
+            <RecentProjectMetaInfo hidden="true">
+              <option name="activationTimestamp" value="1791884140430" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/Downloads">
+          <value>
+            <RecentProjectMetaInfo frameTitle="Downloads – Level1.apk" projectWorkspaceId="3KdOmr6ZVERM4A0RMrx7GieKzmt">
+              <option name="activationTimestamp" value="1791894356636" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-262.9437.185.2621.16467767" />
+              <option name="buildTimestamp" value="1790668440000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="7" />
+              </option>
+              <frame x="0" y="0" width="1461" height="300" extendedState="6" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1791884140763" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="lastOpenedProject" value="$USER_HOME$/Downloads" />
+  </component>
+</application>
